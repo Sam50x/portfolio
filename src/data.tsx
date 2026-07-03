@@ -10,6 +10,7 @@ import RobotIcon from './assets/icons/robot.svg'
 import MLIcon from './assets/icons/machinelearning.svg'
 import PlaneIcon from './assets/icons/plane.svg'
 import PortfolioIcon from './assets/icons/portfolio.svg'
+import ArabicIcon from './assets/icons/arabic.svg'
 
 import D1 from './assets/images/D1.webp'
 import D2 from './assets/images/D2.webp'
@@ -26,12 +27,11 @@ import D12 from './assets/images/D12.webp'
 
 export const projects: Project[] = [
     {
-        title: 'ML from Scratch',
-        description: `Building a comprehensive library of core ML algorithms from mathematical primitives using only NumPy — covering regression (Linear Regression, Regularization, Logistic Regression, Auto Regression), tree-based methods (Decision Trees, Random Forests, Gradient Boosted Trees), unsupervised learning (PCA, K-Means, DBSCAN), and neural networks (MLP with backpropagation) — no high-level ML frameworks used.`,
-        date: 'June 2026 - Present',
-        icon: <img src={MLIcon} alt="lane below" />,
-        github_link: 'https://github.com/Sam50x/ML-from-Scratch',
-        live_demo_link: 'https://youtube.com/playlist?list=PLu3EHtBJ1azw3mVonttdaW_XKpWjCDniA&si=R6hpkdn9Yke50LZ7',
+        title: 'Arabic Handwritten Characters Classifier',
+        description: `Built a CNN that classifies arabic handwritten characters that achieved a 94% accuracy on the test set after applying transfer learning and data augmentation.`,
+        date: 'July 2026',
+        icon: <img src={ArabicIcon} alt="lane below" />,
+        github_link: 'https://github.com/Sam50x/arabic-handwritten-characters-classifier',
     },
     {
         title: 'Lane Below',
