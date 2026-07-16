@@ -27,14 +27,14 @@ import D12 from './assets/images/D12.webp'
 
 export const projects: Project[] = [
     {
-        title: 'Arabic Handwritten Characters Classifier',
+        title: 'Arabic Characters',
         description: `Built a CNN that classifies arabic handwritten characters that achieved a 94% accuracy on the test set after applying transfer learning and data augmentation.`,
         date: 'July 2026',
         icon: <img src={ArabicIcon} alt="cv project" />,
         github_link: 'https://github.com/Sam50x/arabic-handwritten-characters-classifier',
     },
     {
-        title: 'Arabic Handwritten Characters Classifier',
+        title: 'Arabic Reviews',
         description: `Binary sentiment classification on real-world Arabic company reviews. The pipeline covers data cleaning, EDA, stratified splitting, and training a TextVectorization + Embedding + LSTM model from scratch using TensorFlow. Hyperparameters (embedding size, LSTM neurons) were fine-tuned using Keras Tuner RandomSearch across 5 trials, with the best model retrained on the full training set — achieving 86% accuracy on the held-out test set.`,
         date: 'July 2026',
         icon: <img src={ArabicIcon} alt="nlp project" />,
