@@ -24,6 +24,9 @@ import D9 from './assets/images/D9.webp'
 import D10 from './assets/images/D10.webp'
 import D11 from './assets/images/D11.webp'
 import D12 from './assets/images/D12.webp'
+import D13 from './assets/images/D13.webp'
+import D14 from './assets/images/D14.webp'
+import D15 from './assets/images/D15.webp'
 
 export const projects: Project[] = [
     {
@@ -214,7 +217,7 @@ export const skills: Skill[] = [
 ]
 
 export const designs: string[] = [
-    D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12
+    D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15,
 ]
 
 export const positions = {
