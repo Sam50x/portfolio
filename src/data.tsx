@@ -30,6 +30,15 @@ import D15 from './assets/images/D15.webp'
 
 export const projects: Project[] = [
     {
+        title: 'ML From Scratch',
+        description: `Implemented 12 core machine learning algorithms from scratch using only NumPy: linear & logistic regression, KNN, Naive Bayes, SVM, decision trees, random forests, gradient boosting, PCA, K-Means, DBSCAN, and a Gaussian Mixture Model.
+
+        Benchmarked every model against scikit-learn's equivalent on real Kaggle datasets to verify correctness, with several matching scikit-learn's predictions exactly.`,
+        date: 'October 2026 - December 2026',
+        icon: <img src={MLIcon} alt="ML From Scratch" />,
+        github_link: 'https://github.com/Sam50x/ML-from-Scratch',
+    },
+    {
         title: 'Arabic Characters',
         description: `Built a CNN that classifies arabic handwritten characters that achieved a 94% accuracy on the test set after applying transfer learning and data augmentation.`,
         date: 'July 2026',
@@ -46,7 +55,7 @@ export const projects: Project[] = [
     {
         title: 'Lane Below',
         description: `During my internship with Jaris Technologies I will be working on the Lane Below project.
-        
+
         A full autonomous version of all the operations that happen on the lane of an airport.`,
         date: 'December 2025 - February 2026',
         icon: <img src={PlaneIcon} alt="lane below" />,
@@ -101,7 +110,7 @@ export const projects: Project[] = [
         title: 'onTrack',
         description: `A Subscription Tracker where you log each of your subscriptions' details and the app reminds you when it's time to either pay or cancel the subscription.
 
-        This app is what I built while teaching myself how to build mobile apps with React Native and Expo APIs. 
+        This app is what I built while teaching myself how to build mobile apps with React Native and Expo APIs.
 
         Tools: React Native, Expo.io, EAS Build, and Supabase`,
         date: 'September 2025',
@@ -139,7 +148,7 @@ export const experiences: Experience[] = [
         location: 'Remote - France',
         date: 'December 2025 - February 2026',
         description: `During this international internship; I am gaining experience in applied artificial intelligence, systems design, and emerging digital automation technologies.
-        
+
         currently working on the Lane Below project.`,
         icon: <img src={PlaneIcon} alt='plane' />
     },
