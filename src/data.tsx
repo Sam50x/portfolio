@@ -12,21 +12,11 @@ import PlaneIcon from './assets/icons/plane.svg'
 import PortfolioIcon from './assets/icons/portfolio.svg'
 import ArabicIcon from './assets/icons/arabic.svg'
 
-import D1 from './assets/images/D1.webp'
-import D2 from './assets/images/D2.webp'
-import D3 from './assets/images/D3.webp'
-import D4 from './assets/images/D4.webp'
-import D5 from './assets/images/D5.webp'
-import D6 from './assets/images/D6.webp'
-import D7 from './assets/images/D7.webp'
-import D8 from './assets/images/D8.webp'
-import D9 from './assets/images/D9.webp'
-import D10 from './assets/images/D10.webp'
-import D11 from './assets/images/D11.webp'
-import D12 from './assets/images/D12.webp'
-import D13 from './assets/images/D13.webp'
-import D14 from './assets/images/D14.webp'
-import D15 from './assets/images/D15.webp'
+import Vol0 from './assets/images/Vol.0.webp'
+import Vol1 from './assets/images/Vol.1.webp'
+import Vol2 from './assets/images/Vol.2.webp'
+import Vol3 from './assets/images/Vol.3.webp'
+
 
 export const projects: Project[] = [
     {
@@ -226,7 +216,7 @@ export const skills: Skill[] = [
 ]
 
 export const designs: string[] = [
-    D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15,
+    Vol0, Vol1, Vol2, Vol3,
 ]
 
 export const positions = {
