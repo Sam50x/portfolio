@@ -48,7 +48,7 @@ const TMC = () => {
                     className='w-86 md:w-92 lg:w-100 aspect-755/945 overflow-hidden'
                 >
                     <img src={designs[currentIndex]} alt='TMC design'
-                        className='w-full object-cover transition-all duration-300'
+                        className='w-full object-fit transition-all duration-300'
                     />
                 </div>
                 <PrevandNextBtns
